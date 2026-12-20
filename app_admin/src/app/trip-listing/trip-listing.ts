@@ -1,11 +1,13 @@
 import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { TripCardComponent } from '../trip-card/trip-card';
+import { Router } from '@angular/router';
 
+import { TripCardComponent } from '../trip-card/trip-card';
 import { TripDataService } from '../services/trip-data';
+import { AuthenticationService } from '../services/authentication';
 import { Trip } from '../models/trip';
 
-import { Router } from '@angular/router';
+
 
 @Component({
   selector: 'app-trip-listing',
@@ -24,6 +26,7 @@ message: string = '';
 constructor(
   private tripDataService: TripDataService,
   private router: Router,
+  private authenticationService: AuthenticationService,
   private cdr: ChangeDetectorRef
 ) {
   console.log('trip-listing constructor');
@@ -53,6 +56,11 @@ private getStuff(): void {
     }
   })
 }
+
+  public isLoggedIn()
+  {
+    return this.authenticationService.isLoggedIn();
+  }
 
 ngOnInit(): void {
   console.log('ngOnInit');
