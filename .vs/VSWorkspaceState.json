@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app_admin\\src\\app\\edit-trip",
+    "\\app_admin\\src\\app\\trip-card",
+    "\\app_api",
+    "\\app_api\\config",
+    "\\app_api\\models"
+  ],
+  "SelectedNode": "\\app_api\\config\\passport.js",
+  "PreviewInSolutionExplorer": false
+}
